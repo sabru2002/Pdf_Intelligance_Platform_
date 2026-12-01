@@ -1,3 +1,4 @@
+HEAD
 # 📄 PDF Intelligence Platform
 
 An AI-powered web application that enables users to upload PDF documents, extract their content, and interact with them through natural language questions. The platform combines modern web technologies, semantic search, and large language models to provide fast and accurate answers from uploaded documents.
@@ -96,7 +97,7 @@ An AI-powered web application that enables users to upload PDF documents, extrac
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/deepshika1211/Pdf_Intelligance_Platform_.git
+
 cd Pdf_Intelligance_Platform_
 ```
 
@@ -174,13 +175,12 @@ Example API endpoints:
 
 ## 👩‍💻 Author
 
-**Deepshika Yerrangi**
 
-* GitHub: https://github.com/deepshika1211
-* LinkedIn: https://www.linkedin.com/in/deepshika-yerrangi/
 
----
 
 ## 📄 License
 
 This project is intended for educational and learning purposes. Feel free to explore and extend it for personal or academic use.
+=======
+# Pdf_Intelligance_Platform_
+ 69229ffe2b3853220b03e968d42454a9cf54fe86
